@@ -1,6 +1,6 @@
 Welcome to the Universal_Biological_Functions_Database wiki!
 
-## PRIMARY PROCESS
+## PROCESS
 1. Download BioCyc - will require license user name and password
 2. Get user options (update compounds, reactions, proteins or all 3)
 3. Download needed data
@@ -8,29 +8,26 @@ Welcome to the Universal_Biological_Functions_Database wiki!
 5. Compile reactions from Rhea, Kegg, and Biocyc: cross db id mapping, rxn direction, reactants and products
 6. Get UniProt protein ids, BioCyc monomers, Kegg Genes - > link UniProt info (kegg genes, uniprot ids, monomers) to the reactions
 
-## RUN THE SCRIPTS:
-### Biocyc Download Option 1 - divide and conquer
-This way you can get download done in a day or less, but requires multiple shells/a few more lines of code:
-1. Please paste the URL of your biocyc distribution webpage into the wget command below: 
+## DOWNLOAD BIOCYC
+1. Paste the URL of your biocyc distribution webpage into the wget command below: 
     - ex: wget -O biocyc_web.txt http://bioinformatics.ai.sri.com/ecocyc/dist/flatfiles-52983746
     - Paste command into your shell:  
 >  - `wget -O biocyc_web.txt URL`
 >  - `grep -oP "http.*\.tar\.gz" biocyc_web.txt > biocyc_files.txt`
 
-2. Split the file into the number of shells you want to run simultaneously, more = faster
+2. [Optional] Split the file into the number of shells you want to run simultaneously, more = faster
 > * Command below splits into 6 files (xaa, xab, ... xaf), change the 6 below to however many shells you want to run
 > * `split -n l/6 biocyc_files.txt`
 
-3. Run each split file (eg xaa) in its own shell using the following command example
-> * `perl Get_BioCyc.pl -pwd=password -usr=username -in=xaa`
-> > - script found here: https://github.com/TealFurnholm/Universal_Biological_Functions_Database/blob/main/Get_BioCyc.pl
-> > - the username and password is NOT your biocyc login!! 
+3. Either run the biocyc_files.txt file, or run each split file (eg xaa) in its own shell, using the following command
+> * `perl Get_BioCyc.pl -pwd=password -usr=username -in=file`
+> > - Script found here: https://github.com/TealFurnholm/Universal_Biological_Functions_Database/blob/main/Get_BioCyc.pl
+> > - The username and password is NOT your biocyc login!! 
 > > - It is a generic license access BioCyc sends you (check your email)
+> > - If you choose not to split the file, it takes 3-4 days to download the complete biocyc_files.txt
 
-### Biocyc Download Option 2 - just run the main script
-Even if you don't pre download (Option 1), you can just run this script. 
-<br>Without pre download, it will take several days (3-4 ish) to finish.<p>
-### No matter what - run this script!
+
+## CREATE THE DATABASES
 > `perl Create_Functions_Database.pl`
 * To start from scratch, add -ua flags 
     - ex: perl Create_Functions_Database.pl -ua
@@ -41,7 +38,7 @@ Even if you don't pre download (Option 1), you can just run this script.
     - -p flag updates proteins
     - -a flag updates all three
 
-## Output files
+## OUTPUT FILES
 ### The Compound Database
 ==> all_compound_info_AUG_2021.txt <==
 | compound id | charge | formula | mass | kegg | biocyc | chebi | name |
