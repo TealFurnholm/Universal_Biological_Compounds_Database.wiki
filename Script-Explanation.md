@@ -15,3 +15,6 @@ pubchem-biocyc-easy:
 https://pubchem.ncbi.nlm.nih.gov/#query=biocyc&tab=substance
 pubchem-hmdb-easy
 https://pubchem.ncbi.nlm.nih.gov/#query=hmdb&tab=substance
+
+
+inchi to chebi - https://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/structures.csv.gz
