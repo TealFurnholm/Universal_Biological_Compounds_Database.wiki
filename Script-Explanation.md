@@ -18,3 +18,6 @@ https://pubchem.ncbi.nlm.nih.gov/#query=hmdb&tab=substance
 
 
 inchi to chebi - https://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/structures.csv.gz
+
+hmdb to all the needed identifiers! https://hmdb.ca/system/downloads/current/hmdb_metabolites.zip
+HMDB\d+|chemical_formula|average_molecular_weight|inchikey|kegg_id|chebi_id|biocyc_id|pubchem_compound_id|physiological_charge
