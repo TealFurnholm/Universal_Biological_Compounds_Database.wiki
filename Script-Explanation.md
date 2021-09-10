@@ -26,15 +26,17 @@ After downloading any new Pubchem and Biocyc files, run:<br>
 11. Get top formula mass and charges
 12. Loop through compounds, 
     - get top alt cpd ids (based on count of databases with each id-id association)
-    - get top name and top formula, invert id-formula (for next step)
-    - delete and replace all hash data with cleaned/narrowed info
+    - get top formula, invert id-formula (for next step)
 13. Loop through formulas
     - loop through each id with formula
     - for each id loop through all other ids with formula 
     - compare all alt ids for both comparing ids, if they share at least 3 alt ids, merge the two
+    - if one is entirely contained within the other, merge them
     - if the alt ids changed, re-loop (there are a lot of partials/incomplete) and see if more match
-    - print out merged id
-14. Print remaining IDs w/o formulas
+14. Loop through all compounds
+    - using the cleaned cpd ids - get the top names, charge, and mass of the compound
+    - divvy up the compound identifiers by type
+    - print results
 
 
 ## Step3: Make Reactions Database
