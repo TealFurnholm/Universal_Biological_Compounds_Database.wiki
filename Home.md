@@ -3,8 +3,8 @@ Welcome to the Universal_Biological_Functions_Database wiki!
 # PROCESS
 ## 1. Get Function ID <-> Name Conversions 
 Will be needed for later annotations and for various 'omics secondary analyses
- * Download script [here]():
->     perl GetFuncNames.pl
+ * Download script [here](https://github.com/TealFurnholm/Universal_Biological_Functions_Database/blob/main/Get_Function_Names.pl):
+>     perl Get_Function_Names.pl
 
 ## 2. Download BioCyc - requires manual input!
  * Request license: https://bioinformatics.ai.sri.com/ptools/licensing/ptools-license-intermediate.shtml
@@ -52,9 +52,6 @@ Will be needed for later annotations and for various 'omics secondary analyses
 | C00989 | C4H8O3 | 0 | 104.1045 | HMDB0000710;HMDB0015507 | INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-M;INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-N | 4-HYDROXY-BUTYRATE;CPD-8575 | C00989;C01991 | CID:10413;CID:3037032 | CHEBI:136596;CHEBI:16724;CHEBI:30830 | 4_HYDROXYBUTANOATE;4_HYDROXYBUTYRATE |
 | C01991 | C4H8O3 | 0 | 104.1045 | HMDB0000710;HMDB0015507 | INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-M;INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-N | 4-HYDROXY-BUTYRATE;CPD-8575 | C00989;C01991 | CID:10413;CID:3037032 | CHEBI:136596;CHEBI:16724;CHEBI:30830 | 4_HYDROXYBUTANOATE;4_HYDROXYBUTYRATE |
 | CHEBI:136596 | C4H8O3 | 0 | 104.1045 | HMDB0000710;HMDB0015507 | INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-M;INCHI:SJZRECIVHVDYJC-UHFFFAOYSA-N | 4-HYDROXY-BUTYRATE;CPD-8575 | C00989;C01991 | CID:10413;CID:3037032 | CHEBI:136596;CHEBI:16724;CHEBI:30830 | 4_HYDROXYBUTANOATE;4_HYDROXYBUTYRATE |
-
-
-
 
 ### The Reaction Database
 Reactions are organized left-to-right ("LTR"), reactants to products, though the reaction can be bi-directional ("both").<br>
