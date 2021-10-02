@@ -13,9 +13,11 @@ Will be needed for later annotations and for various 'omics secondary analyses
  * Download script found [here](https://github.com/TealFurnholm/Universal_Biological_Functions_Database/blob/main/Get_BioCyc.pl)
    * The username and password comes in your distribution email, is NOT your biocyc login!!
    * run commands in shell:
->     wget -O biocyc_web.txt URL
->     grep -oP "http.*\.tar\.gz" biocyc_web.txt > biocyc_files.txt
->     perl Get_BioCyc.pl -pwd=password -usr=username -in=file
+```
+wget -O biocyc_web.txt URL
+grep -oP "http.*\.tar\.gz" biocyc_web.txt > biocyc_files.txt
+perl Get_BioCyc.pl -pwd=password -usr=username -in=biocyc_files.txt
+```
 
 ## 3. Create Compounds Database
  * Cross maps ids from Chebi, Kegg, Biocyc, Inchi, PubChem, and HMDB
