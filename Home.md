@@ -8,7 +8,7 @@ Will be needed for later annotations and for various 'omics secondary analyses
 
 ## 2. Download BioCyc - requires manual input!
  * Request license: https://bioinformatics.ai.sri.com/ptools/licensing/ptools-license-intermediate.shtml
-   * From the distribution email: paste the URL of your biocyc distribution into the wget command below: 
+   * From the distribution email: paste the **URL** of your biocyc distribution into the wget command below: 
    * ex: wget -O biocyc_web.txt http://bioinformatics.ai.sri.com/ecocyc/dist/flatfiles-52983746
  * Download script found [here](https://github.com/TealFurnholm/Universal_Biological_Functions_Database/blob/main/Get_BioCyc.pl)
    * The username and password comes in your distribution email, is NOT your biocyc login!!
